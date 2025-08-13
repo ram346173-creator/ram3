@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FAQ - NetStore</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    /* Inline FAQ-specific styles */
+    .faq-section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 8px;
+    }
+    .faq-section h1 {
+      text-align: center;
+      color: #0077cc;
+      margin-bottom: 2rem;
+    }
+    .faq-item {
+      margin-bottom: 1.5rem;
+    }
+    .faq-question {
+      font-weight: bold;
+      cursor: pointer;
+      position: relative;
+      padding-right: 20px;
+    }
+    .faq-question::after {
+      content: '+';
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 1.2rem;
+    }
+    .faq-question.active::after {
+      content: '-';
+    }
+    .faq-answer {
+      display: none;
+      margin-top: 0.5rem;
+      padding-left: 1rem;
+      color: #444;
+    }
+    .faq-answer.open {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NetStore</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="faq-section">
+      <h1>Frequently Asked Questions</h1>
+
+      <div class="faq-item">
+        <div class="faq-question">What types of products does NetStore offer?</div>
+        <div class="faq-answer">We offer a range of networking equipment including routers, switches, access points, and firewalls suitable for home, small business, and enterprise use.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Do you ship internationally?</div>
+        <div class="faq-answer">Yes, we ship to most countries. Shipping rates and delivery times vary depending on your location.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What payment methods are accepted?</div>
+        <div class="faq-answer">We accept all major credit/debit cards, PayPal, and wire transfers for bulk orders.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How can I track my order?</div>
+        <div class="faq-answer">Once your order ships, you’ll receive a confirmation email with tracking details.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What is your return policy?</div>
+        <div class="faq-answer">We offer a 30-day return window on most items. Products must be in original condition with all accessories included.</div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 NetStore. All rights reserved.
+  </footer>
+
+  <script>
+    // FAQ Toggle Script
+    const questions = document.querySelectorAll('.faq-question');
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        q.classList.toggle('active');
+        const answer = q.nextElementSibling;
+        answer.classList.toggle('open');
+      });
+    });
+  </script>
+
+</body>
+</html>
